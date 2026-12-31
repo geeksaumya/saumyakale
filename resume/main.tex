@@ -1,0 +1,79 @@
+% Saumya Kale | One-page A4 resume. Compile with pdfLaTeX, XeLaTeX or Tectonic.
+\documentclass[a4paper,11pt]{article}
+% Disable kerning in XeLaTeX to keep names intact when the PDF is read as text.
+\ifdefined\XeTeXversion
+  \usepackage{fontspec}
+  \setmainfont{lmroman10-regular.otf}[
+    BoldFont=lmroman10-bold.otf, ItalicFont=lmroman10-italic.otf,
+    SmallCapsFont=lmromancaps10-regular.otf, Kerning=Off, Ligatures=TeX, RawFeature=-liga]
+\fi
+\usepackage[margin=17mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Saumya Kale - Software Engineering Resume},pdfauthor={Saumya Kale}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\linespread{1.09}\selectfont
+\raggedright
+\hyphenpenalty=10000
+
+% Format each entry as ordinary text in reading order.
+\newcommand{\heading}[1]{%
+  \par\vspace{16pt}{\large\scshape #1}\par\vspace{2pt}\hrule\vspace{8pt}}
+\newcommand{\job}[3]{\textbf{#1} \enspace\textit{#2}\hfill #3\par}
+\newcommand{\project}[3]{\textbf{#1} \enspace #2\hfill\textit{#3}\par}
+\newcommand{\point}[1]{%
+  \par\vspace{3pt}\hangindent=13pt\makebox[13pt][l]{\textbullet}#1\par}
+\newcommand{\nextentry}{\par\vspace{11pt}}
+
+\begin{document}
+{\centering
+  {\Huge\bfseries Saumya Kale}\par\vspace{5pt}
+  Pune, India \quad +91 9028280593 \quad
+  \href{mailto:saumyakale29@gmail.com}{saumyakale29@gmail.com}\par\vspace{2pt}
+  \href{https://saumyakale.netlify.app/}{saumyakale.netlify.app}\quad
+  \href{https://github.com/geeksaumya}{github.com/geeksaumya}\quad
+  \href{https://www.linkedin.com/in/saumyakale/}{linkedin.com/in/saumyakale}\par
+}
+
+\heading{Education}
+\textbf{Pimpri Chinchwad University, Pune} \hfill Expected 2027\par
+B.Tech in Computer Science Engineering \hfill CGPA 8.63
+
+\heading{Experience}
+\job{EMACRON Technologies LLP}{Full Stack Intern}{Aug 2026 -- Present}
+\point{Added direct editing to NandedMart listings and fixed booking permissions and form validation errors. Tracked defects against an 82-case QA plan.}
+\point{Fixed horizontal scrolling caused by long store updates and reviews. Verified the layout at 7 screen widths from 320 to 1,440 pixels.}
+
+\nextentry
+\job{Tata Motors Commercial Vehicles}{Software Engineer Intern}{Jun 2025 -- Sep 2025}
+\point{Developed a Flask and MySQL dashboard for QR-based attendance tracking across a program with 50+ training courses and 10,000+ technicians.}
+\point{Added Excel imports and exports for 100+ records and designed a workflow to issue certificates.}
+
+\nextentry
+\job{Personifwy}{Artificial Intelligence Intern}{Aug 2024 -- Sep 2024}
+\point{Trained TensorFlow models for IMDb review sentiment analysis and image classification.}
+
+\heading{Projects}
+\project{\href{https://github.com/geeksaumya/worthwait}{WorthWait}}{Price history and tracking}{Python, Flask, PostgreSQL}
+\point{Built a Flask API to compare prices across sellers for the same product variant and measure advertised discounts against each seller's price history.}
+\point{Verified that a five-listing comparison used at most three SQL queries. All 122 tests passed across SQLite and PostgreSQL, including a 1,001-point price history.}
+
+\nextentry
+\project{JARVIS}{Personal AI assistant}{React, TypeScript, FastAPI, SQLite}
+\point{Built a chat interface that retrieves tasks and goals for the signed-in user, cites its sources and requests confirmation before changing a task.}
+\point{Made idea sync idempotent so retries cannot create duplicates. Validated account isolation and conflict handling in a suite of 71 backend tests and 8 web tests.}
+
+\nextentry
+\project{NandedMart}{Local marketplace at EMACRON}{React, Node.js, Express, PostgreSQL}
+\point{Implemented typo-tolerant search with PostgreSQL trigrams and parsed location phrases separately so shoppers can search for a product in a specific area.}
+\point{Built REST APIs for saved stores and merchant posts. Added image uploads to Cloudflare R2.}
+
+\heading{Technical Skills}
+\textbf{Languages} \quad Python, JavaScript, TypeScript, SQL, C++\par
+\textbf{Web} \quad React, Node.js, Express, Flask, FastAPI, REST APIs, HTML, CSS, Tailwind CSS\par
+\textbf{Data and tools} \quad PostgreSQL, MySQL, SQLite, SQLAlchemy, TensorFlow, Git, pytest, Playwright
+\end{document}
