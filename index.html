@@ -47,6 +47,12 @@ footer a { padding:6px 0 }
   footer .email { font-size:clamp(20px,6.7vw,36px) }
   footer nav { font:inherit; gap:26px }
 }
+article h3 { margin:0; font:inherit }
+article small { display:block; margin:8px 0 12px; line-height:1.5 }
+article ul { margin:0; padding:0 0 0 19px; max-width:780px; font:17px/1.52 Arial,sans-serif; color:#505057 }
+article li+li { margin-top:5px }
+article li::marker { color:#097672 }
+#background p { max-width:850px; font-size:17px }
 </style>
 </head>
 <body>
@@ -63,7 +69,7 @@ footer a { padding:6px 0 }
     <div class="project">
       <div>
         <p>Is 33% off a good deal? In the demo, a ₹300 mug is 33% below its ₹450 list price, but only 10% below the seller’s ₹333 average.</p>
-        <p>I built a Flask API to compare the same product across sellers. Try the sample data to explore price history, track an item and set a target price.</p>
+        <p>I built a Flask API to compare the same product across sellers. In tests, comparing 5 listings took at most 3 SQL queries. Try tracking a price with sample data.</p>
         <div class="project-links">
           <a href="previews/worthwait/index.html#product/mug">Try the demo ↗</a>
           <a href="https://github.com/geeksaumya/worthwait">Source code ↗</a>
@@ -81,7 +87,7 @@ footer a { padding:6px 0 }
     <div class="project">
       <div>
         <p>“What should I do next?” JARVIS answers using your own tasks and goals. You can check the records behind each answer and review task changes before saving them.</p>
-        <p>I built the chat and idea inbox in React. The FastAPI backend keeps each account’s records separate and prevents duplicate ideas when a sync request is retried.</p>
+        <p>I built the chat and idea inbox in React. The FastAPI backend keeps each account’s records separate and prevents duplicate ideas when a sync request is retried. I checked these workflows with 71 backend tests and 8 web tests.</p>
         <div class="project-links">
           <a href="assets/jarvis.jpg">Desktop preview ↗</a>
           <a href="assets/jarvis-mobile.jpg">Mobile preview ↗</a>
@@ -100,8 +106,9 @@ footer a { padding:6px 0 }
     <div class="project">
       <div>
         <p>Search for “mobiles in Nanded” and the marketplace looks for phones in the right city. I built the logic that separates products from places and handles typos using PostgreSQL trigrams.</p>
-        <p>I also built saved stores and merchant posts across React and Express, integrated image uploads with Cloudflare R2 and fixed booking permissions.</p>
+        <p>I built a 4-step store registration flow with Cloudflare R2 uploads and added saved stores, reviews and merchant posts. Cached translations support English, Hindi and Marathi.</p>
         <div class="project-links">
+          <a href="https://nandedmart.org/">Visit NandedMart ↗</a>
           <a href="assets/nandedmart.jpg">Store registration preview ↗</a>
           <a hidden data-slot="demo">Live demo ↗</a>
           <a hidden data-slot="source">Source code ↗</a>
@@ -116,15 +123,28 @@ footer a { padding:6px 0 }
 
 <section id="experience" aria-labelledby="experience-title">
   <h2 id="experience-title">Experience</h2>
-  <article><span>Aug 2026 – Present</span>EMACRON Technologies LLP
-    <p>Full Stack Intern · I work on NandedMart’s search, store and booking features. I document defects and retest fixes as part of an 82-case QA plan.</p>
+  <article><span>Aug 2026 – Present</span><h3>EMACRON Technologies LLP</h3>
+    <small>Full Stack Intern · React / Express / PostgreSQL</small>
+    <ul><li>Built 4 NandedMart dashboards for customers, merchants, sales staff and admins, with role-based access and WhatsApp verification.</li>
+    <li>Connected store verification, quote requests and banner approvals to the merchant and admin dashboards. Added QR loyalty cards for customers.</li>
+    <li>Fixed booking permissions and listing validation. Tracked defects against an 82-case QA plan and checked layouts at 7 widths from 320 to 1,440 pixels.</li></ul>
   </article>
-  <article><span>Jun – Sep 2025</span>Tata Motors Commercial Vehicles
-    <p>Software Engineer Intern · I built a Flask and MySQL dashboard for QR attendance and training records, with Excel import and export for 100+ records.</p>
+  <article><span>Jun – Sep 2025</span><h3>Tata Motors Commercial Vehicles</h3>
+    <small>Software Engineer Intern · Flask / MySQL</small>
+    <ul><li>Built a QR attendance dashboard for a training program covering 50+ courses and 10,000+ technicians.</li>
+    <li>Added Excel imports and exports for 100+ records and designed a certificate issuance workflow.</li></ul>
   </article>
-  <article><span>Aug – Sep 2024</span>Personifwy
-    <p>Artificial Intelligence Intern · I trained and evaluated TensorFlow models for film review sentiment and image classification.</p>
+  <article><span>Aug – Sep 2024</span><h3>Personifwy</h3>
+    <small>Artificial Intelligence Intern · Python / TensorFlow</small>
+    <ul><li>Trained and evaluated models for 2 classification tasks, predicting sentiment in IMDb reviews and identifying image categories.</li></ul>
   </article>
+</section>
+<section id="background">
+  <h2>Education &amp; tools</h2>
+  <p><strong>Pimpri Chinchwad University, Pune</strong> · B.Tech in Computer Science Engineering<br>Expected 2027 · CGPA 8.63</p>
+  <p><strong>Languages</strong> · Python, JavaScript, TypeScript, SQL, C++<br>
+  <strong>Development</strong> · React, Node.js, Express, Flask, FastAPI, PostgreSQL<br>
+  <strong>Testing</strong> · pytest, Playwright</p>
 </section>
 
 <h2 id="contact">Let’s connect</h2>
