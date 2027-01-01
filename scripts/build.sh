@@ -27,6 +27,6 @@ if ! grep -Fq 'Output written on main.xdv (1 page,' "$work/main.log" ||
 fi
 
 mkdir -p dist
-cp index.html favicon.svg dist/
+cp index.html favicon.svg 404.html dist/
 cp -R assets previews dist/
 cp "$work/main.pdf" dist/Saumya-Kale.pdf

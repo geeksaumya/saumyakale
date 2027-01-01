@@ -37,7 +37,7 @@ function icon(name) {
 }
 
 function artwork(product) {
-  return `<div class="art ${product.productId}"><img alt="" src="images/${product.productId}.webp"></div>`;
+  return `<div class="art ${product.productId}"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="${({mug:"M9 13H33V32Q33 38 27 38H15Q9 38 9 32ZM33 16H37A6 6 0 0 1 37 28H33",headphones:"M8 30V23A16 16 0 0 1 40 23V30M8 23H15V38H8ZM40 23H33V38H40Z",camera:"M6 15H16L19 10H29L32 15H42V38H6ZM32 26A8 8 0 1 1 16 26A8 8 0 1 1 32 26",tote:"M10 16H38L41 40H7ZM17 21V13A7 7 0 0 1 31 13V21"})[product.productId]}"/></svg></div>`;
 }
 
 function bookmark(item, expanded = false) {
@@ -100,7 +100,7 @@ function explore() {
           <div class="try">Try <button data-action="example">a sample retailer link</button> or search “mug”.</div>
         </div>
         <div class="scene" aria-hidden="true">
-          <img src="images/hero.webp" alt="" fetchpriority="high" width="1536" height="1024">
+          <svg viewBox="0 0 400 200" fill="none" stroke="#097672" stroke-width="3"><path d="M20 45L90 65L160 25L230 108L300 130L370 170"/><circle cx="370" cy="170" r="8"/></svg>
         </div>
       </div>
     </section>

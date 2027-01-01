@@ -313,3 +313,4 @@ fieldset { border: none; margin: 0; min-width: 0; padding: 0; }
   .card .bookmark { min-width: 32px; }
   .identity h1 { font-size: 1.42rem; }
 }
+.art{display:grid;place-items:center;color:#136863}.art svg{width:65%}.scene svg{width:88%}

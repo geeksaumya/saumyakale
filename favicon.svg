@@ -1,3 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <text x="4" y="39" fill="#097672" font-family="Georgia, serif" font-size="43" font-weight="bold" font-style="italic" letter-spacing="-3">S.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100" stroke="#097672" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<title>Sunflower</title>
+<style>@media(prefers-color-scheme:dark){svg{stroke:#4ec8be}}@media(max-width:32px){svg{stroke-width:4}.fine{display:none}}</style>
+<defs>
+ <g id="petal">
+  <path d="M-4-20Q-7-36 0-48Q7-36 4-20"/>
+  <path class="fine" d="M-1-22Q-2-30 0-39M2-22Q3-28 2-34M5-29Q8-36 8-44Q13-39 13-33"/>
+ </g>
+ <g id="quarter"><use href="#petal"/><use href="#petal" transform="rotate(22.5)"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(67.5)"/></g>
+</defs>
+<use href="#quarter"/><use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+<circle r="20"/>
+<g class="fine" stroke-dasharray="1 5"><circle r="15"/><circle r="10" transform="rotate(16)"/><circle r="5"/></g>
 </svg>
